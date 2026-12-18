@@ -95,6 +95,16 @@
         },
         "platform": {
             "php": "8.4.0"
+        },
+        "policy": {
+            "cooldown": {
+                "period": "3 days",
+                "ignore": {
+                    "symfony/*": "Correctifs de sécurité de Symfony",
+                    "laravel/*": "Éditeur du framework",
+                    "illuminate/*": "Composants du framework"
+                }
+            }
         }
     },
     "minimum-stability": "stable",
